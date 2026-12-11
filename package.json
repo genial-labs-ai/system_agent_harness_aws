@@ -6,7 +6,7 @@
   "license": "MIT",
   "devDependencies": {
     "@marp-team/marp-cli": "4.5.1",
-    "promptfoo": "0.124.0",
+    "promptfoo": "0.127.0",
     "puppeteer-core": "24.43.1"
   },
   "engines": {
